@@ -7,7 +7,7 @@ permalink: /support
 
 Need help with borNote, found a bug, or have an idea?
 
-- **Report a problem or request a feature:** [open an issue](https://github.com/borna761/bornote-releases/issues/new). Please say which macOS version you use and what you expected to happen.
+- **Report a problem or request a feature:** [open an issue](https://github.com/borna761/bornote-releases/issues/new). Please say which macOS or Android version you use and what you expected to happen.
 - **Browse known issues:** [github.com/borna761/bornote-releases/issues](https://github.com/borna761/bornote-releases/issues)
 - **Email:** borna.safai@gmail.com
 
